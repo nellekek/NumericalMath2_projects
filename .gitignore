@@ -10,4 +10,4 @@
 # But, in HW03, ignore everything *except* HW03
 HW_03/*
 !HW_03/Poisson2D_template.py
-!HW_03/Poisson2d_test.py
+!HW_03/Poisson2D_test.py
